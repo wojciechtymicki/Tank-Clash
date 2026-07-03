@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tank Clash</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game">
+    <canvas id="canvas" width="672" height="672"></canvas>
+
+    <!-- Lobby / status overlay -->
+    <div id="overlay">
+      <h1>TANK CLASH</h1>
+
+      <div id="lobby-create" class="panel hidden">
+        <p>1v1 tank battle. Create a game and send the link to your opponent.</p>
+        <button id="createBtn">Create Game</button>
+      </div>
+
+      <div id="lobby-link" class="panel hidden">
+        <p>Share this link with your opponent:</p>
+        <div class="linkrow">
+          <input id="linkBox" type="text" readonly />
+          <button id="copyBtn">Copy</button>
+        </div>
+        <p class="muted">Waiting for opponent to join…</p>
+      </div>
+
+      <div id="lobby-join" class="panel hidden">
+        <p id="joinStatus">Connecting to game…</p>
+      </div>
+    </div>
+
+    <!-- HUD -->
+    <div id="hud" class="hidden">
+      <span id="hp"></span>
+    </div>
+
+    <!-- End screen -->
+    <div id="endscreen" class="hidden">
+      <h2 id="endText"></h2>
+      <button onclick="location.href = location.pathname">New Game</button>
+    </div>
+  </div>
+
+  <p class="controls">Arrow keys move &amp; aim · Spacebar shoots</p>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="js/net.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

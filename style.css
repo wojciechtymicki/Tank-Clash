@@ -1,0 +1,110 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #111;
+  color: #eee;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 24px;
+  gap: 16px;
+}
+
+#game {
+  position: relative;
+  width: 672px;
+  height: 672px;
+}
+
+#canvas {
+  background: #000;
+  display: block;
+  border: 2px solid #333;
+}
+
+.hidden { display: none !important; }
+
+/* Overlay */
+#overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+  padding: 24px;
+}
+
+#overlay h1 {
+  font-size: 42px;
+  letter-spacing: 6px;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  max-width: 420px;
+}
+
+.muted { color: #888; font-size: 13px; }
+
+button {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 12px 22px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:hover { background: #388e3c; }
+
+.linkrow { display: flex; gap: 8px; width: 100%; }
+
+#linkBox {
+  flex: 1;
+  background: #000;
+  color: #6f6;
+  border: 1px solid #333;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 12px;
+}
+
+#copyBtn { background: #444; }
+#copyBtn:hover { background: #555; }
+
+/* HUD */
+#hud {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-size: 15px;
+  text-shadow: 0 0 4px #000;
+  pointer-events: none;
+}
+
+/* End screen */
+#endscreen {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+#endText { font-size: 36px; letter-spacing: 3px; }
+
+.controls { color: #777; font-size: 13px; }
